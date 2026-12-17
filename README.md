@@ -15,7 +15,7 @@ Open to remote work or on-site in Rome.
 
 ## 🚀 Projects
 - **[Phishing URL Detector](https://github.com/DeMaio-27/phishing-url-detector)**: ML classifier for phishing hostnames. I found and removed a data-source leakage that inflated F1 from 0.76 to 0.89; grouped 5-fold evaluation, temporal test on fresh data, error analysis, FastAPI + web page, Docker, CI and a reproducible data snapshot (Python, scikit-learn).
-- **[School Digital Hub](https://github.com/DeMaio-27/school-digital-hub-v2)**: school management platform with role-based dashboards, API tokens, audit logs and CSRF protection; v3.0.0 with tests and static analysis in CI (PHP/MySQL). Started as my high school final project.
+- **[School Digital Hub](https://github.com/DeMaio-27/school-digital-hub-v2)**: school management platform with role-based dashboards, API tokens, audit logs and CSRF protection; v3.0.1 with tests and static analysis in CI (PHP/MySQL). Started as my high school final project.
 - **[Wayfinder](https://github.com/DeMaio-27/wayfinder)**: time-first map app: reachable areas, places ranked by travel time, route planning (FastAPI + React/TypeScript).
 - **[Portfolio](https://demaio-27.github.io/Portfolio/)**: my personal website.
 
