@@ -1,7 +1,7 @@
 # Hi, I'm Federico 👋
 
-**Computer Engineering & AI student at Roma Tre University** (Rome, Italy).
-I like building things that work end to end: backends, databases, and the occasional map.
+**Computer and AI Engineering student at Roma Tre University** (Ingegneria Informatica e dell'Intelligenza Artificiale, Rome, Italy).
+I build machine learning and backend projects end to end, with a focus on cybersecurity.
 
 🔎 **Looking for a summer 2027 internship (June–September)** as a software engineer / developer, ideally in ML or security.
 Open to remote work or on-site in Rome.
@@ -11,12 +11,12 @@ Open to remote work or on-site in Rome.
 - **Web & data:** HTML/CSS, MySQL
 - **ML & backend:** scikit-learn, pandas, FastAPI
 - **Tools:** Git & GitHub, Docker, GitHub Actions, VS Code
-- **Currently exploring:** machine learning for cybersecurity, cloud computing
+- **Currently exploring:** machine learning for cybersecurity
 
 ## 🚀 Projects
-- **[Phishing URL Detector](https://github.com/DeMaio-27/phishing-url-detector)**: ML classifier for phishing hostnames. I found and removed a data-source leakage that inflated F1 from 0.76 to 0.89; grouped 5-fold evaluation, FastAPI + web page, Docker, CI and a reproducible data snapshot (Python, scikit-learn).
-- **[School Digital Hub](https://github.com/DeMaio-27/school-digital-hub-v2)**: school digitalization platform with role-based login and dashboards (PHP/MySQL). Started as my high school final project and still evolving.
-- **[Wayfinder](https://github.com/DeMaio-27/wayfinder)**: routing experiments on maps (Python + TypeScript).
+- **[Phishing URL Detector](https://github.com/DeMaio-27/phishing-url-detector)**: ML classifier for phishing hostnames. I found and removed a data-source leakage that inflated F1 from 0.76 to 0.89; grouped 5-fold evaluation, temporal test on fresh data, error analysis, FastAPI + web page, Docker, CI and a reproducible data snapshot (Python, scikit-learn).
+- **[School Digital Hub](https://github.com/DeMaio-27/school-digital-hub-v2)**: school management platform with role-based dashboards, API tokens, audit logs and CSRF protection; v3.0.0 with tests and static analysis in CI (PHP/MySQL). Started as my high school final project.
+- **[Wayfinder](https://github.com/DeMaio-27/wayfinder)**: time-first map app: reachable areas, places ranked by travel time, route planning (FastAPI + React/TypeScript).
 - **[Portfolio](https://demaio-27.github.io/Portfolio/)**: my personal website.
 
 ## 🌍 Beyond code
